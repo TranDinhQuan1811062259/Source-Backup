@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Nếu dòng trên bị gạch đỏ hoặc lỗi, hãy quay lại dùng: */
+/* 
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*/
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f8f9fd;
+}
